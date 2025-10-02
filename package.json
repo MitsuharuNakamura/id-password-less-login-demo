@@ -1,5 +1,5 @@
 {
-  "name": "passkey-demo",
+  "name": "id-password-less-login-demo",
   "version": "1.0.0",
   "description": "Twilio Verify Passkeys Demo Application",
   "main": "server.js",
